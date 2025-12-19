@@ -1,0 +1,17 @@
+<table>
+  <thead>
+    <tr>
+      <th>Имя</th>
+      <th>Кол-во</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for order in orders %}
+    <tr>
+        <td>{{order.name}}</td>
+        <td>{{order.k}}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<a href="{{path("stat")}}">Список клиентов</a>

@@ -1,0 +1,17 @@
+<table>
+    <thead>
+      <tr>
+        <th>Сумма</th>
+        <th>Имя</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for order in orders %}
+      <tr>
+          <td>{{order.avg}}</td>
+          <td>{{order.name}}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>>
+  <a href="{{path("stat")}}">Вернуться к списку кол-ва заказов</a>

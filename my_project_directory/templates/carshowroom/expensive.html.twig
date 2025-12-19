@@ -1,0 +1,17 @@
+<table>
+    <thead>
+      <tr>
+        <th>Cумма</th>
+        <th>Название машины</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for car in cars %}
+      <tr>
+          <td>{{car.price}}</td>
+          <td>{{car.name}}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>>
+  <a href="{{path("avg")}}">Список средних трат покупателей</a>
